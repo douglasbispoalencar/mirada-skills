@@ -8,7 +8,7 @@ Mirada is a retail-intelligence startup for CPG/FMCG brands in LATAM. The Presal
 
 | Skill | Purpose | Primary user |
 |---|---|---|
-| [`presales-research`](skills/presales-research/SKILL.md) | Pre-demo investigation: qualify a prospect, scope the vertical, size the operational pain, map competitors, and find demo-material leads via Brave Search through the Pipeworx connector → `research_brief.md`. | Research Agent |
+| [`presales-research`](skills/presales-research/SKILL.md) | Company/market research with **Brave Search**, returning a structured research brief. Built for use directly in **Cowork** (chat with Claude) — profile a prospect, scope a vertical, size the pain, map competitors, gather leads. | Anyone doing research in Cowork |
 | [`computer-vision-presales`](skills/computer-vision-presales/SKILL.md) | End-to-end CV demo pipeline: brief → dataset sourcing → frame extraction → Roboflow labeling → YOLO11 fine-tune → demo video → executive deck. | Training Agent, Demo Agent |
 | [`claude-code-presales`](skills/claude-code-presales/SKILL.md) | Operating the Mirada VPS via Claude Code: Docker, Paperclip plugin install, presales pipeline shell/Python recipes, env management, upgrades. | Data Agent, Training Agent, Demo Agent |
 
